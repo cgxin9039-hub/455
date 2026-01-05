@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>進階踩地雷</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>經典踩地雷</h1>
+        
+        <div class="controls">
+            <select id="difficulty">
+                <option value="easy">初級 (9x9, 10雷)</option>
+                <option value="medium">中級 (16x16, 40雷)</option>
+                <option value="hard">高級 (30x16, 99雷)</option>
+            </select>
+            <button id="reset-btn">重新開始</button>
+        </div>
+
+        <div class="stats">
+            <div>🚩 剩餘地雷：<span id="mine-count">0</span></div>
+            <div>⏱️ 時間：<span id="timer">0</span>s</div>
+        </div>
+
+        <div id="grid" class="grid"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

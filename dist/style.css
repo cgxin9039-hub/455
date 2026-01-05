@@ -1,0 +1,58 @@
+body {
+    background-color: #f0f0f0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.game-container {
+    background: #e0e0e0;
+    padding: 20px;
+    border: 3px solid #7b7b7b;
+    box-shadow: inset 3px 3px #fff, 5px 5px 15px rgba(0,0,0,0.3);
+}
+
+h1 { text-align: center; margin-top: 0; color: #333; }
+
+.controls, .stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.grid {
+    display: grid;
+    background-color: #7b7b7b;
+    border: 3px solid #7b7b7b;
+    gap: 1px;
+    margin: 0 auto;
+}
+
+.cell {
+    width: 25px;
+    height: 25px;
+    background-color: #bdbdbd;
+    border: 3px outset #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.cell.revealed {
+    background-color: #d1d1d1;
+    border: 1px solid #999;
+}
+
+.cell.mine { background-color: #ff4d4d; }
+.cell.flagged::after { content: "🚩"; }
+
+/* 數字顏色 */
+.n1 { color: blue; }
+.n2 { color: green; }
+.n3 { color: red; }
+.n4 { color: darkblue; }
+.n5 { color: darkred; }
